@@ -1,8 +1,17 @@
 
 import { Hono } from "hono";
 import db from "./db/db.js";
+import { cors } from "hono/cors";
 
 const app = new Hono();
+
+app.use("*", cors({
+  origin: [
+    "https://nutm-attendance.vercel.app/"],
+  allowMethods: ["GET"],
+  allowHeaders: ["Content-Type", "Authorization"]
+}))
+
 
 app.get("/", (c) => {
   return c.json({
