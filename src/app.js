@@ -13,11 +13,12 @@ app.get("/", (c) => {
 
 app.get("/attendance/students", async (c) => {
   await db.read();
+  const students = db.data.studentProfiles
   console.log(db.data.studentProfiles.length)
   return c.json({
-    total: db.data.studentProfiles.length,
-    lastUpdated: db.data.studentProfiles[0]["lastUpdated"],
-    students: db.data.studentProfiles
+    total: students.length,
+    lastUpdated: students[0]["lastUpdated"],
+    students: students
   });
 });
 
