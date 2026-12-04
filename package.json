@@ -1,0 +1,22 @@
+{
+    "name": "attendance-backend",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "nodemon --env-file=.env --watch src --ignore '*.json' src/index.js",
+        "start": "node src/index.js"
+    },
+    "keywords": [],
+    "type": "module",
+    "dependencies": {
+        "hono": "^4.13.23",
+        "lowdb": "^7.0.1",
+        "node-cron": "^4.6.0",
+        "papaparse": "^5.7.1"
+    },
+    "devDependencies": {
+        "@hono/node-server": "^2.1.11",
+        "nodemon": "^3.1.14"
+    }
+}

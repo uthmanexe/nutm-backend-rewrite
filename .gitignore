@@ -1,0 +1,14 @@
+node_modules/
+.env
+dist/
+build/
+out/
+logs/
+*.log
+npm-debug.log*
+.cache/
+.eslintcache
+.npm
+.vscode/
+.idea/
+db.json
