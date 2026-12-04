@@ -5,6 +5,7 @@
     "main": "index.js",
     "scripts": {
         "dev": "nodemon --env-file=.env --watch src --ignore '*.json' src/index.js",
+        "build": "node --env-file=.env src/index.js",
         "start": "node src/index.js"
     },
     "keywords": [],
