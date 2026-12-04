@@ -9,8 +9,8 @@ const PORT = Number(process.env.PORT) || 8787;
 serve({
   fetch: app.fetch,
   port: PORT,
-}, (info) => {
-  initializeDatabase()
+}, async (info) => {
+  await initializeDatabase()
   console.log(`Server is up and running on http://localhost:${info.port}`);
 });
 

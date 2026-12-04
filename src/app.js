@@ -7,7 +7,7 @@ const app = new Hono();
 
 app.use("*", cors({
   origin: [
-    "https://nutm-attendance.vercel.app/"],
+    "https://nutm-attendance.vercel.app"],
   allowMethods: ["GET"],
   allowHeaders: ["Content-Type", "Authorization"]
 }))
