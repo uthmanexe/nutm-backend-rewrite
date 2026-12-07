@@ -14,7 +14,7 @@ serve({
   console.log(`Server is up and running on http://localhost:${info.port}`);
 });
 
-cron.schedule("* * * * *", async () => {
+cron.schedule("0 */12 * * *", async () => {
   try {
     console.log("Running scheduled attendance sync...");
     await fetchData();
