@@ -31,6 +31,11 @@ app.get("/attendance/students", async (c) => {
   });
 });
 
+app.get("/health", (c) => {
+  return c.json({ "Backend": "Up and running" })
+})
+
+
 app.get("/:identifier", async (c) => {
   await db.read();
   const { identifier } = c.req.param();
@@ -50,6 +55,5 @@ app.get("/:identifier", async (c) => {
     student
   });
 });
-
 
 export default app;
