@@ -32,6 +32,7 @@ app.get("/attendance/students", async (c) => {
 });
 
 app.get("/health", (c) => {
+  console.log("Visit made")
   return c.json({ "Backend": "Up and running" })
 })
 
